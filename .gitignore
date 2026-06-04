@@ -1,0 +1,29 @@
+# Dossiers et environnements
+venv/
+.venv/
+__pycache__/
+.vscode/
+.streamlit/
+
+# Données et résultats
+data/
+results/
+results inf50/
+logs/
+plots/
+checkpoints/
+
+# Fichiers spécifiques
+*.nii.gz
+*.png
+*.jpg
+*.pbix
+*.bat
+*.txt
+*.docx
+
+# Fichiers temporaires ou logs
+*.log
+*.tfevents.*
+
+Documentation/
